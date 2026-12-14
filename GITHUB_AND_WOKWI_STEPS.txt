@@ -1,17 +1,1 @@
-GITHUB UPLOAD (manual)
-1. Sign in at https://github.com/
-2. Click New repository.
-3. Repository name: smart-restaurant-food-temperature-monitor
-4. Choose Public (unless your lecturer specifies private), then Create repository.
-5. Click Add file -> Upload files.
-6. Upload README.md, sketch.ino, diagram.json, libraries.txt, and Course_Paper_Draft.docx (if you want the paper in the repository).
-7. Commit changes.
-8. Copy the repository URL and paste it into the appendix of the Word paper and Moodle submission comments if requested.
 
-WOKWI SETUP
-1. Open https://wokwi.com/projects/new/esp32
-2. Replace sketch.ino and diagram.json with the supplied files.
-3. Open Libraries Manager / add libraries OneWire and DallasTemperature if prompted.
-4. Start simulation. Open Serial Monitor.
-5. Click the DS18B20 sensor and test 4.0 C, 5.0 C, and 8.0 C.
-6. Save the project and copy its share URL.
